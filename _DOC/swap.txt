@@ -4,5 +4,10 @@
 -Criar o projeto com estruturação json (npm init)
 - Criar um repositório público no GitHub
 - Fazer comits utilizando os verbos corretos
+- Informações públicas sobre os Filme/Séries: 
+  https://www.themoviedb.org/
+-Separação de arquivos por responsabilidades:
 -SRC --> Pasta 
 -img--> Cartaz (imagens)
+-audio --> Audio IA da transcrição (arquivo interno)
+-css --> Estilização:
